@@ -1,0 +1,1 @@
+<p>Поиск: <code>grep -lrin "string" *</code></p>
