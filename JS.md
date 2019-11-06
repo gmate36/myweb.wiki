@@ -1,1 +1,1 @@
-1
+<p>Кол-во элементов на странице <code>document.getElementsByTagName(‘element’);</code></p>
